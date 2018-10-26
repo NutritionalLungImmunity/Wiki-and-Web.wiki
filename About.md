@@ -8,4 +8,4 @@ Current project participants include the following:
 * [Dr. Reinhard Laubenbacher ](https://www.jax.org/research-and-faculty/faculty/reinhard-laubenbacher)
 ([UConn Health](https://health.uconn.edu/) / [JAX](https://www.jax.org/research-and-faculty/research-labs/the-laubenbacher-lab))
 * [Dr. Borna Mehrad](https://pulmonary.medicine.ufl.edu/about-us/meet-the-team/faculty/borna-mehrad-md/) ([University of Florida Health](https://ufhealth.org/))
-* [Dr. William Schroeder](https://www.kitware.com/will-schroeder/) ([Kitware](kitware.com))
+* [Dr. William Schroeder](https://www.kitware.com/will-schroeder/) ([Kitware](https://kitware.com))

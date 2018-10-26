@@ -1,3 +1,3 @@
-# [Welcome](Home)
-# About
-# Resources
+## [Welcome](Home)
+## About
+## Resources

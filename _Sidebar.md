@@ -1,4 +1,5 @@
 * [**Welcome**](Home)
   *  [About](About)
 * [**Resources**](Resources)
+  * [Meeting Notes](Meeting_Notes)
   * [Presentation Materials](Presentation_Materials)

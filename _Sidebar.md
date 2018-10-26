@@ -2,7 +2,7 @@
   *  [About](About)
 * [**Resources**](Resources)
   * [Meeting Notes](Meeting_Notes)
-  * [Presentation Materials](Presentation_Materials)
+  * [Presentation Materials](Presentation-Materials)
   * [Publications](Publications)
   * [Software](Software)
   * [Data](Data)

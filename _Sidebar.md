@@ -3,3 +3,6 @@
 * [**Resources**](Resources)
   * [Meeting Notes](Meeting_Notes)
   * [Presentation Materials](Presentation_Materials)
+  * [Publications](Publications)
+  * [Software](Software)
+  * [Data](Data)

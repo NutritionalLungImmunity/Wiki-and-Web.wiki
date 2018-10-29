@@ -4,5 +4,7 @@ The following are various software resources as contained in github repositories
 
 Other software used in this project.
 * The Visualization Toolkit ([VTK](vtk.org)) - C++/Python library for 3D visualization, data analysis, computational geometry
-* [VTK.js](https://kitware.github.io/vtk-js/index.html) - VTK for the web (JavaScript)
 * [ParaView](paraview.org) - Application built on VTK for scalable large data visualization
+* [VTK.js](https://kitware.github.io/vtk-js/index.html) - VTK for the web (JavaScript)
+* [ParaView Glance](https://kitware.github.io/paraview-glance/app/) - A web-enabled application built on VTK.js
+  * Sample data file (.glance) for ParaView Glance

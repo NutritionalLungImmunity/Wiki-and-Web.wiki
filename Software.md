@@ -7,4 +7,4 @@ Other software used in this project.
 * [ParaView](paraview.org) - Application built on VTK for scalable large data visualization
 * [VTK.js](https://kitware.github.io/vtk-js/index.html) - VTK for the web (JavaScript)
 * [ParaView Glance](https://kitware.github.io/paraview-glance/app/) - A web-enabled application built on VTK.js
-  * Sample data file (.glance) for ParaView Glance
+  * Sample data file ([LungScale.glance](https://github.com/LungFungalGrowth/Wiki-and-Web/blob/master/Media/LungScale.glance)) for ParaView Glance

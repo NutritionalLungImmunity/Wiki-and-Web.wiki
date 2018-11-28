@@ -4,5 +4,5 @@ The following is an aggregation of related presentation materials.
 [meeting](https://www.imagwiki.nibib.nih.gov/content/2018-imag-futures-interactive-agenda).
   * [Project Summary](https://github.com/LungFungalGrowth/Wiki-and-Web/blob/master/Media/MSMConferencePoster.Final_A0.pdf) - A modular approach to multiscale modeling of the innate immune response to invasive aspergillosis
   * [Model Credibility Summary](https://github.com/LungFungalGrowth/Wiki-and-Web/blob/master/Media/MSM.ModelCredibility.Final.A0.pdf) - Summarize model credibility plan
-  * [Workflow](Media/Workflow.pdf) - High level view of project workflow, particularly focused on data.
+  * [Workflow](https://github.com/LungFungalGrowth/Wiki-and-Web/blob/master/Media/Workflow.pdf) - High level view of project workflow, particularly focused on data.
 
